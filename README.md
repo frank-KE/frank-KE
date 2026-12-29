@@ -47,11 +47,4 @@ Version Control    Git
 - 💼 LinkedIn — https://www.linkedin.com/in/frankline-kipruto/
 
 ---
-Reconnaissance: nmap, gobuster, ffuf, theHarvester — for mapping targets and gathering intelligence.
-
-Exploitation: Metasploit, Burp Suite, sqlmap, Hydra — to identify and leverage vulnerabilities.
-
-Post-Exploitation: LinPEAS, privilege escalation checklists, BloodHound — for maintaining access and escalating privileges.
-
-Supporting Tools: Wireshark for traffic analysis, John the Ripper for password cracking, Git for version control.
 ⭐️ *From "have you tried turning it off and on again" to "have you tried `nmap -sV`"*
