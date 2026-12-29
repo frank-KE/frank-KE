@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm **frank-KE** — a learner turning curiosity into exploits. 🕵️‍♂️
+I'm **Frankline Kipruto Korir** — a learner turning curiosity into exploits. 🕵️‍♂️
 
 ```text
 ┌─[frank@parrot]─[~]
@@ -12,7 +12,7 @@ I'm **frank-KE** — a learner turning curiosity into exploits. 🕵️‍♂️
 ### 🔐 Cybersecurity Journey
 
 - 🛡️ Currently leveling up my offensive & defensive skills on **TryHackMe** and **Hack The Box**
-- 🧪 Practicing: network enumeration, web exploitation, privilege escalation, OSINT
+- 🧪 Practicing: network enumeration CISCO, web exploitation, privilege escalation, OSINT
 - 🔭 Working toward: OSCP / eJPT certification
 - 🌱 Learning in public — repo full of write-ups, scripts, and "oh, that's how that works" moments
 - 💬 Ask me about: CTFs, Linux, TryHackMe rooms I just crushed
