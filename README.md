@@ -39,9 +39,10 @@ Other      Wireshark · John the Ripper · Git
 
 ### 📫 Find me
 
-- 🧠 TryHackMe — coming soon
+- 🧠 TryHackMe — https://tryhackme.com/p/CI37?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=5a3183dba64b&utm_source=copy&share_date=2026-12-29&shareCode=352c2af985d4
+- 
 - 🎯 Hack The Box — coming soon
-- 💼 LinkedIn — coming soon
+- 💼 LinkedIn — https://www.linkedin.com/in/frankline-kipruto/
 
 ---
 
